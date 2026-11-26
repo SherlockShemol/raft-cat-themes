@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Raft Cat Theme · 橘猫 (Ginger Cat)",
+  "version": "1.0.0",
+  "description": "橘猫 · Ginger Cat: a cat theme for the Raft web app, with pixel cats on the top bar and rail.",
+  "homepage_url": "https://github.com/SherlockShemol/raft-cat-themes",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://app.raft.build/*"
+      ],
+      "css": [
+        "theme.css"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
